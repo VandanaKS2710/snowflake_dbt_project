@@ -1,0 +1,26 @@
+version: 2
+
+sources:
+  - name: netflix
+    description: "Netflix data source"
+    database: MOVIELENS
+    schema: RAW
+    tables:
+      - name: movies
+        identifier: raw_movies
+        description: "Raw movies table"
+      - name: ratings
+        identifier: raw_ratings
+        description: "Raw ratings table"
+      - name: tags
+        identifier: raw_tags
+        description: "Raw tags table"
+      - name: links
+        identifier: raw_links
+        description: "Raw links table"
+      - name: genome_tags
+        identifier: raw_genome_tags
+        description: "Raw genome tags table"
+      - name: genome_scores
+        identifier: raw_genome_scores
+        description: "Raw genome scores table"
