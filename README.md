@@ -17,3 +17,6 @@ Try running the following commands:
 - Find [dbt events](https://events.getdbt.com) near you
 - Check out [the blog](https://blog.getdbt.com/) for the latest news on dbt's development and best practices
 >>>>>>> c9ddf9e (Initial dbt project commit)
+
+## Snowflake & dbt Setup
+Models, snapshots, and tests validated locally against Snowflake.
